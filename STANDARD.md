@@ -49,6 +49,8 @@ ISC, MPL-2.0), is looked after and has a fixed version. Look for a proven one be
   capinfra, `run` and `check` are about tasks.
 - `login`, `use` and `logout` are for the tool of another computer, and `--context` is for one command.
   `local` is this computer. In capinfra it is where one starts, with no login.
+- What installs and looks after the server of this machine is under `local`: `capibox local install`.
+  In capinfra it is under `server`, because there `local` already means working without one.
 - `--project` says which project.
 - A command that deletes asks first, and has `--yes` for scripts.
 
