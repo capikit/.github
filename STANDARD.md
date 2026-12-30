@@ -9,7 +9,7 @@ the two do not agree, the difference has a reason written there.
 
 | Tool | Takes care of | Runs on | Port |
 |---|---|---|---|
-| **capinfra** | many servers, over SSH | your own computer | 7070 |
+| **capinfra** | many servers, over SSH | your own computer, or a server for a team | 7070 |
 | **capibox** | the containers of one server, with domains and HTTPS | the server | 7171 |
 | **capiflow** | workflows, tables, small apps and the assistant | the server, or a capibox | 7272 |
 
@@ -40,14 +40,15 @@ ISC, MPL-2.0), is looked after and has a fixed version. Look for a proven one be
 ## Commands
 
 - The form is **thing, then verb**: `capibox container list`, `capinfra host create`.
-- The verbs are the same for everything: `list`, `show`, `create`, `edit`, `delete`. No second name
-  for the same verb.
+- The verbs are the same for everything: `list`, `show`, `create`, `edit`, `delete`. The only short
+  forms are `ls` and `rm`.
 - Changing a value is always `edit`. There is no command for one field.
 - What is not a value has a verb that says what it does: `run`, `stop`, `restart`, `logs`.
-- What works on everything is at the top: `status`, `apply`, `diff`, `export`, `explain`.
-- `status` says where the command is connected and how things are.
+- What is about everything stands alone, at the top. `status` says where the command acts and how
+  things are. In capibox and capiflow, `apply`, `diff`, `export` and `explain` are about files; in
+  capinfra, `run` and `check` are about tasks.
 - `login`, `use` and `logout` are for the tool of another computer, and `--context` is for one command.
-  `local` is this computer. In capinfra it is the start, and needs no login.
+  `local` is this computer. In capinfra it is where one starts, with no login.
 - `--project` says which project.
 - A command that deletes asks first, and has `--yes` for scripts.
 
@@ -97,7 +98,7 @@ is compared with the one it replaces and is approved before it comes in.
 |---|---|
 | Code, comments, commits, pull requests, commands and logs | English |
 | The panel | English, Portuguese and Spanish, chosen by the person |
-| `README.md` | English, Portuguese and Spanish, changed together |
+| `README.md` | English, Portuguese and Spanish in one file, changed together, with the same examples |
 | The other pages of `docs/` | English |
 
 Write in short sentences with common words. No jargon, no selling, and no names of other products,
