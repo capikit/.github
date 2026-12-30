@@ -9,7 +9,7 @@ the two do not agree, the difference has a reason written there.
 
 | Tool | Takes care of | Runs on | Port |
 |---|---|---|---|
-| **capinfra** | many servers, over SSH | your own computer, or a server for a team | 7070 |
+| **capiops** | many servers, over SSH | your own computer, or a server for a team | 7070 |
 | **capibox** | the containers of one server, with domains and HTTPS | the server | 7171 |
 | **capiflow** | workflows, tables, small apps and the assistant | the server, or a capibox | 7272 |
 
@@ -40,18 +40,20 @@ ISC, MPL-2.0), is looked after and has a fixed version. Look for a proven one be
 
 ## Commands
 
-- The form is **thing, then verb**: `capibox container list`, `capinfra host create`.
+- The command can be shorter than the name of the tool: `cops` is the one of capiops. Folders, service
+  and variables have the whole name.
+- The form is **thing, then verb**: `capibox container list`, `cops host create`.
 - The verbs are the same for everything: `list`, `show`, `create`, `edit`, `delete`. The only short
   forms are `ls` and `rm`.
 - Changing a value is always `edit`. There is no command for one field.
 - What is not a value has a verb that says what it does: `run`, `stop`, `restart`, `logs`.
 - What is about everything stands alone, at the top. `status` says where the command acts and how
   things are. In capibox and capiflow, `apply`, `diff`, `export` and `explain` are about files; in
-  capinfra, `run` and `lint` are about tasks.
+  capiops, `run` and `lint` are about tasks.
 - `login`, `use` and `logout` are for the tool of another computer, and `--context` is for one command.
-  `local` is this computer. In capinfra it is where one starts, with no login.
+  `local` is this computer. In capiops it is where one starts, with no login.
 - What installs and looks after the server of this machine is under `local`: `capibox local install`.
-  In capinfra it is under `server`, because there `local` already means working without one.
+  In capiops it is under `server`, because there `local` already means working without one.
 - `--project` says which project.
 - A command that deletes asks first, and has `--yes` for scripts.
 - Nobody waits in front of a still terminal: what takes a while has a spinner, a bar when the size is
@@ -60,7 +62,7 @@ ISC, MPL-2.0), is looked after and has a fixed version. Look for a proven one be
 ## Settings
 
 - The order is: option of the command, environment, file, default.
-- Variables start with the name of the tool: `CAPINFRA_`, `CAPIBOX_`, `CAPIFLOW_`.
+- Variables start with the name of the tool: `CAPIOPS_`, `CAPIBOX_`, `CAPIFLOW_`.
 - Nothing private is written in the file of settings, in the log or in an answer.
 
 ## Files
