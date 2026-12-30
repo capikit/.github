@@ -46,8 +46,9 @@ ISC, MPL-2.0), is looked after and has a fixed version. Look for a proven one be
 - What is not a value has a verb that says what it does: `run`, `stop`, `restart`, `logs`.
 - What works on everything is at the top: `status`, `apply`, `diff`, `export`, `explain`.
 - `status` says where the command is connected and how things are.
-- In capibox and capiflow, `login` and `use` choose the server and the workspace, and `local` is about
-  the server of this machine. capinfra has no server to sign in to: `serve` opens its API and panel.
+- `login`, `use` and `logout` are for the tool of another computer, and `--context` is for one command.
+  `local` is this computer. In capinfra it is the start, and needs no login.
+- `--project` says which project.
 - A command that deletes asks first, and has `--yes` for scripts.
 
 ## Settings
