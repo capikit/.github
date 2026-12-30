@@ -30,6 +30,7 @@ the two do not agree, the difference has a reason written there.
 | API | `chi` |
 | Database | `bun`, with SQLite inside the program |
 | Log | `log/slog` |
+| Terminal | the libraries of [Charm](https://charm.land): Bubble Tea, Lip Gloss and Huh |
 | Panel | SvelteKit, Tailwind and shadcn-svelte, built with Bun and carried in the binary |
 | Signatures | `minisign` |
 
@@ -53,6 +54,8 @@ ISC, MPL-2.0), is looked after and has a fixed version. Look for a proven one be
   In capinfra it is under `server`, because there `local` already means working without one.
 - `--project` says which project.
 - A command that deletes asks first, and has `--yes` for scripts.
+- Nobody waits in front of a still terminal: what takes a while has a spinner, a bar when the size is
+  known, and a line of what ended. In a pipe or in a log there is only plain text.
 
 ## Settings
 
