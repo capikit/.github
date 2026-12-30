@@ -76,7 +76,9 @@ is wrong and what to write. A password never goes in a file: the file names a se
   when there is one.
 - The roles go up in this order: viewer, operator, editor, admin, owner. A tool may leave out those
   that it does not need.
-- An AI agent connects at `/mcp`.
+- An AI agent connects at `/api/v1/mcp`, a route of the API like the others, and signs in with OAuth in
+  the browser. Only the addresses that OAuth itself fixes, `/.well-known/...`, are outside of it. In a
+  tool that also works without a server, the `mcp` command does the same over stdin and stdout.
 
 ## Panel
 
