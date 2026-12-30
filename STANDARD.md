@@ -46,7 +46,7 @@ ISC, MPL-2.0), is looked after and has a fixed version. Look for a proven one be
 - What is not a value has a verb that says what it does: `run`, `stop`, `restart`, `logs`.
 - What is about everything stands alone, at the top. `status` says where the command acts and how
   things are. In capibox and capiflow, `apply`, `diff`, `export` and `explain` are about files; in
-  capinfra, `run` and `check` are about tasks.
+  capinfra, `run` and `lint` are about tasks.
 - `login`, `use` and `logout` are for the tool of another computer, and `--context` is for one command.
   `local` is this computer. In capinfra it is where one starts, with no login.
 - What installs and looks after the server of this machine is under `local`: `capibox local install`.
