@@ -6,21 +6,27 @@
 
 ### Serious infrastructure. Friendly capybaras.
 
-**Ready-made kits for building Go apps.**
+**Tools for your own servers, and the Go libraries they are made of.**
 
 </div>
 
-Every app needs some code that is hard to get right and is the same each time, like signing people in. Each kit here solves one of these problems, so you write only what makes your app yours.
+## Libraries
 
-- **One problem, one repository.** Import only the kits you need.
-- **Independent.** A kit does not need the others.
+Some code is hard to get right and is the same in every program, like keeping a password. Each library here solves one of these problems for a Go program, and our own tools use them.
+
+| Library | What it does |
+|---|---|
+| [release](https://github.com/capikit/release) | Signed releases on GitHub: find, check, install, undo and update by themselves |
+| [auth](https://github.com/capikit/auth) | Passwords, and the tokens of sessions and API keys |
+| [vault](https://github.com/capikit/vault) | Seals the secrets that a program keeps in its database |
+| [netguard](https://github.com/capikit/netguard) | Keeps connections to addresses that people choose out of the server and its private network |
+| [containers](https://github.com/capikit/containers) | A small client for the engine that runs containers on a machine |
+| [wallcron](https://github.com/capikit/wallcron) | Cron schedules by the clock on the wall, also on a machine that goes to sleep |
+| [checks](https://github.com/capikit/checks) | Commands that check a repository before a change goes in |
+
+- **One problem, one repository.** Import only what you need.
 - **Built on proven libraries**, instead of doing their work again.
-
-## Kits
-
-| Kit | What it does | Status |
-|---|---|---|
-| `auth` | Sign-in, sessions and permissions | planned, the first one |
+- **Before 1.0**, a name can still change from one version to the next.
 
 ## capivaraflow
 

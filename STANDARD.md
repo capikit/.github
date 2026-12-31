@@ -40,13 +40,23 @@ ISC, MPL-2.0), is looked after and has a fixed version. Look for a proven one be
 
 ### What the tools share
 
-[kit](https://github.com/capikit/kit) has the code that is the same in all of them: signed releases and
-updates, passwords and keys, sealed secrets, the way out to the network, the client of Docker, schedules,
-and commands for the checks. A tool imports it in a fixed version, as any other library.
+The code that is the same in all of them is in libraries, one repository for one subject. A tool imports
+each in a fixed version, as any other library.
+
+| Repository | Has |
+|---|---|
+| [release](https://github.com/capikit/release) | signed releases: find, check, install, undo, and a service that updates itself |
+| [auth](https://github.com/capikit/auth) | passwords, and the tokens of sessions and API keys |
+| [vault](https://github.com/capikit/vault) | secrets sealed in the database |
+| [netguard](https://github.com/capikit/netguard) | the way out to addresses that people choose |
+| [containers](https://github.com/capikit/containers) | a client for the engine that runs containers |
+| [wallcron](https://github.com/capikit/wallcron) | schedules by the clock on the wall |
+| [checks](https://github.com/capikit/checks) | the commands that check a change: coverage, private data and licences |
 
 - Look there before writing one of these. What it lacks is a pull request there, not a copy here.
 - Code goes there when two tools have the same, it changes little, and a fault in it would have to be
   corrected in each of them. What still changes every week stays in its tool.
+- A new subject is a new repository. One library imports another only when it needs it to do its job.
 - It knows no tool: names, prefixes and settings are given to it. It imports nothing of a tool.
 - A tool takes a new version when it suits it. A correction of security, at once.
 
@@ -127,6 +137,8 @@ except where one is the subject.
 
 ## A repository
 
+- Its name says what it does, and is never the name of a product of somebody else. The `README.md` may
+  say which products it works with, and that it is not made by them.
 - `README.md`: what it is, why it exists, how to install it and the first steps.
 - `AGENTS.md`: what is particular to it, for people and AI agents. `CLAUDE.md` only points to it.
 - `docs/`: one page for each subject, with `development.md` (how to change it) and `internals.md`
@@ -137,7 +149,7 @@ except where one is the subject.
 - `pkg/`: only when there is something that other people can import, such as `pkg/sdk`, to write
   modules or plugins of that tool. It imports nothing of `internal/`, and a change there does not
   break who already uses it. Each tool has its own: none of them imports the one of another. What all of
-  them need is in kit.
+  them need is in [the libraries](#what-the-tools-share).
 - `deploy/install.sh`, `SECURITY.md`, `LICENSE` (Apache-2.0) and `VERSION`.
 
 A change corrects the docs, the help of the commands and the pictures it touches, in the same pull
