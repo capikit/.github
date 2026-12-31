@@ -38,6 +38,18 @@ Do not take another part for the same job, and do not leave one out because a to
 and npx are not used, not even in CI. A new library has a permissive licence (MIT, BSD, Apache-2.0,
 ISC, MPL-2.0), is looked after and has a fixed version. Look for a proven one before writing your own.
 
+### What the tools share
+
+[kit](https://github.com/capikit/kit) has the code that is the same in all of them: signed releases and
+updates, passwords and keys, sealed secrets, the way out to the network, the client of Docker, schedules,
+and commands for the checks. A tool imports it in a fixed version, as any other library.
+
+- Look there before writing one of these. What it lacks is a pull request there, not a copy here.
+- Code goes there when two tools have the same, it changes little, and a fault in it would have to be
+  corrected in each of them. What still changes every week stays in its tool.
+- It knows no tool: names, prefixes and settings are given to it. It imports nothing of a tool.
+- A tool takes a new version when it suits it. A correction of security, at once.
+
 ## Commands
 
 - The command can be shorter than the name of the tool: `cops` is the one of capiops. Folders, service
@@ -124,7 +136,8 @@ except where one is the subject.
 - `cmd/`: where each program starts. `internal/`: its code, that nobody outside can import.
 - `pkg/`: only when there is something that other people can import, such as `pkg/sdk`, to write
   modules or plugins of that tool. It imports nothing of `internal/`, and a change there does not
-  break who already uses it. Each tool has its own: none of them imports the one of another.
+  break who already uses it. Each tool has its own: none of them imports the one of another. What all of
+  them need is in kit.
 - `deploy/install.sh`, `SECURITY.md`, `LICENSE` (Apache-2.0) and `VERSION`.
 
 A change corrects the docs, the help of the commands and the pictures it touches, in the same pull
