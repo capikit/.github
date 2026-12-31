@@ -36,6 +36,7 @@ Some code is hard to get right and is the same in every program, like keeping a 
 | [netguard](https://github.com/capikit/netguard) | Keeps connections to addresses that people choose out of the server and its private network |
 | [containers](https://github.com/capikit/containers) | A small client for the engine that runs containers on a machine |
 | [wallcron](https://github.com/capikit/wallcron) | Cron schedules by the clock on the wall, also on a machine that goes to sleep |
+| [assistant](https://github.com/capikit/assistant) | The loop of an AI assistant in a Go program, and the providers of its models |
 | [checks](https://github.com/capikit/checks) | Commands that check a repository before a change goes in |
 
 - **One problem, one repository.** Import only what you need.
