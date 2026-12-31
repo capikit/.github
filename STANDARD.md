@@ -51,6 +51,7 @@ each in a fixed version, as any other library.
 | [netguard](https://github.com/capikit/netguard) | the way out to addresses that people choose |
 | [containers](https://github.com/capikit/containers) | a client for the engine that runs containers |
 | [wallcron](https://github.com/capikit/wallcron) | schedules by the clock on the wall |
+| [assistant](https://github.com/capikit/assistant) | the loop of an AI assistant, and the providers of its models |
 | [checks](https://github.com/capikit/checks) | the commands that check a change: coverage, private data and licences |
 
 - Look there before writing one of these. What it lacks is a pull request there, not a copy here.
