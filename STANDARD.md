@@ -74,7 +74,7 @@ is wrong and what to write. A password never goes in a file: the file names a se
 
 - One way in: the commands, the panel, the files and the assistant all use it. A new feature is in
   every one of them in the same change.
-- Everything is under `/api/v1`, with `Authorization: Bearer`. Keys start with `cin_`, `cbx_` or
+- Everything is under `/api/v1`, with `Authorization: Bearer`. Keys start with `cops_`, `cbx_` or
   `cfl_`, are shown once and are kept only as a hash.
 - `GET /api/v1/health` says that it is alive, and `GET /api/v1/reference` lists every route.
 - A list is a plain array. An error is `{"error": {"code", "message"}}`, with `field` or `resource`
