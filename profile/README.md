@@ -4,6 +4,8 @@
 
 # capikit
 
+### Serious infrastructure. Friendly capybaras.
+
 **Ready-made kits for building Go apps.**
 
 </div>
