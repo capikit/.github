@@ -121,6 +121,10 @@ except where one is the subject.
   (how the parts fit).
 - `Makefile`: the same names everywhere: `build`, `test`, `cover`, `e2e`, `check`, `release`,
   `sign-release`. No target deletes files.
+- `cmd/`: where each program starts. `internal/`: its code, that nobody outside can import.
+- `pkg/`: only when there is something that other people can import, such as `pkg/sdk`, to write
+  modules or plugins of that tool. It imports nothing of `internal/`, and a change there does not
+  break who already uses it. Each tool has its own: none of them imports the one of another.
 - `deploy/install.sh`, `SECURITY.md`, `LICENSE` (Apache-2.0) and `VERSION`.
 
 A change corrects the docs, the help of the commands and the pictures it touches, in the same pull
