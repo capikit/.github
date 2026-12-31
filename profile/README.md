@@ -10,6 +10,20 @@
 
 </div>
 
+## Tools
+
+| Tool | What it does | Runs on |
+|---|---|---|
+| [capiops](https://github.com/capikit/capiops) | Looks after many Linux servers over SSH, with nothing installed on them | your own computer, or a server for a team |
+| [capibox](https://github.com/capikit/capibox) | Runs the containers of a server, with domains and HTTPS | the server |
+| [capiflow](https://github.com/capikit/capiflow) | Workflows, tables, small apps, and an assistant that builds them with you | the server, or a capibox |
+
+- **Each one works alone**, and completes the others: capiops prepares the servers, capibox keeps the programs running on them, and capiflow does the work that repeats.
+- **One program to install.** Each is a single binary, with commands, a panel in the browser and an API.
+- **Learn one, know the others.** They follow [the same standard](https://github.com/capikit/.github/blob/main/STANDARD.md).
+
+They are still before 1.0: they work and are tested, and things may still change. The README of each one says how to install it.
+
 ## Libraries
 
 Some code is hard to get right and is the same in every program, like keeping a password. Each library here solves one of these problems for a Go program, and our own tools use them.
@@ -30,7 +44,7 @@ Some code is hard to get right and is the same in every program, like keeping a 
 
 ## capivaraflow
 
-The first app that lives here. Automations, small apps and infrastructure in one program you run on your own Linux server. An AI assistant builds with you on a visual canvas, from blocks that are already tested, and you can open any step and change it yourself.
+Automations, small apps and infrastructure in one program you run on your own Linux server. An AI assistant builds with you on a visual canvas, from blocks that are already tested, and you can open any step and change it yourself.
 
 [![The capivaraflow editor, with a workflow on the canvas](https://raw.githubusercontent.com/capikit/capivaraflow/main/docs/images/editor.png)](https://github.com/capikit/capivaraflow)
 
