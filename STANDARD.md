@@ -12,6 +12,7 @@ the two do not agree, the difference has a reason written there.
 | **capiops** | many servers, over SSH | your own computer, or a server for a team | 7070 |
 | **capibox** | the containers of one server, with domains and HTTPS | the server | 7171 |
 | **capiflow** | workflows, tables, small apps and the assistant | the server, or a capibox | 7272 |
+| **capiscreen** | the pages of a program, put together from blocks | your own computer | 7373 |
 
 - Each one works alone, and completes the others.
 - They talk only through their APIs, with a key that a person gives. None reads the files or the

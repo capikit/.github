@@ -17,6 +17,7 @@
 | [capiops](https://github.com/capikit/capiops) | Looks after many Linux servers over SSH, with nothing installed on them | your own computer, or a server for a team |
 | [capibox](https://github.com/capikit/capibox) | Runs the containers of a server, with domains and HTTPS | the server |
 | [capiflow](https://github.com/capikit/capiflow) | Workflows, tables, small apps, and an assistant that builds them with you | the server, or a capibox |
+| [capiscreen](https://github.com/capikit/capiscreen) | Pages for a program in any language, put together from blocks by people and AI agents | your computer |
 
 - **Each one works alone**, and completes the others: capiops prepares the servers, capibox keeps the programs running on them, and capiflow does the work that repeats.
 - **One program to install.** Each is a single binary, with commands, a panel in the browser and an API.
